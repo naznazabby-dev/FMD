@@ -1,0 +1,6 @@
+{
+  "name": "Tabungan Family Day 2027",
+  "description": "Aplikasi pencatatan dan rekap tabungan mingguan peserta Family Day 2027 dengan ekspor/impor Excel dan backup JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
